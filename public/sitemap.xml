@@ -1,18 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://drhichamseffar.com/</loc>
-    <lastmod>2026-02-18</lastmod>
+    <loc>https://www.dromarelouali.com/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://drhichamseffar.com/profile.jpg</image:loc>
-      <image:title>Dr Seffar Hicham - Gynécologue Obstétricien à Inezgane</image:title>
-      <image:caption>Cabinet médical du Dr Seffar Hicham à Inezgane</image:caption>
+      <image:loc>https://www.dromarelouali.com/profile.jpg</image:loc>
+      <image:title>Dr Omar EL OUALI - Gynécologue Obstétricien à Rabat Océan</image:title>
+      <image:caption>Cabinet médical du Dr Omar EL OUALI à Rabat, Secteur Océan</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://drhichamseffar.com/logo.png</image:loc>
-      <image:title>Logo Dr Seffar Hicham</image:title>
+      <image:loc>https://www.dromarelouali.com/logo.png</image:loc>
+      <image:title>Logo Dr Omar EL OUALI</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.dromarelouali.com/salledechographie.jpeg</image:loc>
+      <image:title>Salle d'échographie 3D/4D - Cabinet Dr Omar EL OUALI Rabat</image:title>
     </image:image>
   </url>
 </urlset>
